@@ -55,7 +55,7 @@ def create_game_frame(user_img, name, role, power, tagline):
     draw.rectangle([30, 30, W - 30, H - 30], outline=neon_pink, width=3)
 
     # User Photo ko resize aur square crop karna
-    user_img = ImageOps.convert(user_img, "RGB")
+    user_img = user_img.convert("RGB")
     user_img = ImageOps.fit(user_img, (420, 420), Image.Resampling.LANCZOS)
 
     # Photo Frame
