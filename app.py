@@ -67,7 +67,7 @@ def create_game_frame(user_img, name, role, power, tagline):
     # Power Rating Badge (Top Right)
     draw.ellipse(bbox, fill=(255, 20, 147), outline="white", width=4)
 
-    draw.text((462, 78), f"{power}", (fill="white", font=font_large)
+    draw.text((462, 78), f"{power}", fill="white", font=font_large)
 
     # Player Details
     draw.text((60, 535), f"{name.upper()}", (fill=neon_green, font=font_large)
