@@ -75,8 +75,8 @@ def create_game_frame(user_img, name, role, power, tagline):
 
     if tagline.strip():
         draw.text(
-            (60, 650), f'"{tagline}"', fill=(200, 210, 220), font=font_small
-        )
+            (60, 650), f'"{tagline}"', fill=(200, 210, 220), font=font_small)
+    
 
     # Footer
     draw.line([(60, 740), (540, 740)], fill=neon_pink, width=3)
